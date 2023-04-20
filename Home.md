@@ -6,7 +6,7 @@ Welcome to the bugsplat-java wiki!
 2. Install mvn
 3. Install gpg
 4. Configure gpg key
-5. Add settings.xml under C:\Users\{{user}}\.m2
+5. Add settings.xml under C:\Users\your-username\.m2
 
 ```xml
 <settings>
